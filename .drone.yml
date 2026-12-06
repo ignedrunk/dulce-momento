@@ -1,0 +1,16 @@
+# Integración continua con Drone: compila y ejecuta las pruebas JUnit en cada push y pull request.
+kind: pipeline
+type: docker
+name: default
+
+steps:
+  - name: pruebas
+    image: maven:3.9-eclipse-temurin-11
+    commands:
+      - mvn -B verify
+
+trigger:
+  branch:
+    - master
+    - develop
+    - feature/*

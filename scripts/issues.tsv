@@ -1,0 +1,36 @@
+1	RF-01 Pantalla de inicio por rol	elemento: E1 Interfaz web responsiva;prioridad: debe;oleada-1;est: 3 h;frontend	Beta	01-RF-01.md	cerrar
+2	RF-02 Inicio de sesión	elemento: E2 Seguridad y usuarios;prioridad: debe;oleada-1;est: 6 h;backend;seguridad;pruebas	Beta	02-RF-02.md	cerrar
+3	RF-03 Roles de usuario	elemento: E2 Seguridad y usuarios;prioridad: debe;oleada-1;est: 4 h;backend;seguridad	Beta	03-RF-03.md	cerrar
+4	RF-04 Cierre y expiración de sesión	elemento: E2 Seguridad y usuarios;prioridad: debería;oleada-1;est: 2 h;backend;seguridad	Beta	04-RF-04.md	cerrar
+5	RF-05 Gestión de usuarios	elemento: E2 Seguridad y usuarios;prioridad: debería;oleada-1;est: 6 h;backend;frontend;seguridad	Beta	05-RF-05.md	abierto
+6	RF-06 Alta y edición de sabores	elemento: E3 Catálogo de sabores y precios;prioridad: debe;oleada-1;est: 5 h;backend;frontend;base-de-datos	Beta	06-RF-06.md	cerrar
+7	RF-07 Precio de venta con histórico	elemento: E3 Catálogo de sabores y precios;prioridad: debe;oleada-1;est: 5 h;backend;base-de-datos	Beta	07-RF-07.md	abierto
+8	RF-08 Baja lógica de sabores	elemento: E3 Catálogo de sabores y precios;prioridad: debería;oleada-1;est: 2 h;backend	Beta	08-RF-08.md	cerrar
+9	RF-09 Registro de ventas del día	elemento: E4 Ventas diarias;prioridad: debe;oleada-1;est: 8 h;backend;frontend;base-de-datos;pruebas	Beta	09-RF-09.md	cerrar
+10	RF-10 Total del día	elemento: E4 Ventas diarias;prioridad: debe;oleada-1;est: 3 h;backend;pruebas	Beta	10-RF-10.md	cerrar
+11	RF-11 Corrección con motivo	elemento: E4 Ventas diarias;prioridad: debería;oleada-2;est: 5 h;backend;base-de-datos;seguridad	Beta	11-RF-11.md	abierto
+12	RF-12 Consulta por fecha y semana	elemento: E4 Ventas diarias;prioridad: debería;oleada-2;est: 5 h;backend;frontend	Beta	12-RF-12.md	abierto
+13	RF-13 Captura de días anteriores	elemento: E4 Ventas diarias;prioridad: debería;oleada-2;est: 3 h;backend;frontend	Beta	13-RF-13.md	abierto
+14	RF-14 Registro de tanda producida	elemento: E5 Producción e inventario;prioridad: debería;oleada-2;est: 5 h;backend;frontend;base-de-datos	Beta	14-RF-14.md	abierto
+15	RF-15 Existencia por sabor	elemento: E5 Producción e inventario;prioridad: debería;oleada-2;est: 4 h;backend;frontend;pruebas	Beta	15-RF-15.md	abierto
+16	RF-16 Conteo físico y merma	elemento: E5 Producción e inventario;prioridad: podría;oleada-3;est: 4 h;backend;frontend	RC / GA	16-RF-16.md	abierto
+17	RF-17 Sugerencia de producción	elemento: E5 Producción e inventario;prioridad: podría;oleada-3;est: 6 h;backend;frontend	RC / GA	17-RF-17.md	abierto
+18	RF-18 Costo base por pieza	elemento: E6 Costos, margen y punto de equilibrio;prioridad: debe;oleada-2;est: 4 h;backend;frontend;pruebas	Beta	18-RF-18.md	abierto
+19	RF-19 Costo adicional por sabor	elemento: E6 Costos, margen y punto de equilibrio;prioridad: debe;oleada-2;est: 5 h;backend;frontend;base-de-datos	Beta	19-RF-19.md	abierto
+20	RF-20 Costos fijos mensuales	elemento: E6 Costos, margen y punto de equilibrio;prioridad: debe;oleada-2;est: 4 h;backend;frontend;base-de-datos	Beta	20-RF-20.md	abierto
+21	RF-21 Costo unitario y margen	elemento: E6 Costos, margen y punto de equilibrio;prioridad: debe;oleada-2;est: 5 h;backend;frontend;pruebas	Beta	21-RF-21.md	abierto
+22	RF-22 Resumen diario, semanal y mensual	elemento: E7 Reportes y tablero;prioridad: debe;oleada-3;est: 8 h;backend;frontend;base-de-datos	RC / GA	22-RF-22.md	abierto
+23	RF-23 Punto de equilibrio	elemento: E7 Reportes y tablero;prioridad: debe;oleada-3;est: 4 h;backend;frontend	RC / GA	23-RF-23.md	abierto
+24	RF-24 Ranking de sabores y días	elemento: E7 Reportes y tablero;prioridad: debería;oleada-3;est: 5 h;backend;frontend	RC / GA	24-RF-24.md	abierto
+25	RF-25 Avance contra la meta	elemento: E7 Reportes y tablero;prioridad: debería;oleada-3;est: 6 h;frontend	RC / GA	25-RF-25.md	abierto
+26	RF-26 Exportación de reportes	elemento: E7 Reportes y tablero;prioridad: podría;oleada-3;est: 5 h;backend	RC / GA	26-RF-26.md	abierto
+27	RF-27 Importación del Excel histórico	elemento: E8 Datos, importación y respaldo;prioridad: debería;oleada-2;est: 8 h;backend;frontend;base-de-datos	Beta	27-RF-27.md	abierto
+28	RF-28 Respaldo de la base	elemento: E8 Datos, importación y respaldo;prioridad: debería;oleada-3;est: 4 h;backend;seguridad	RC / GA	28-RF-28.md	abierto
+29	T-01 Despliegue en servidor con HTTPS	tarea transversal;prioridad: debe;est: 8 h;despliegue;seguridad	Beta	29-T-01.md	abierto
+30	T-02 Pruebas de aceptación con la productora	tarea transversal;prioridad: debería;est: 6 h;pruebas	RC / GA	30-T-02.md	abierto
+31	T-03 Guía de uso para la capturista	tarea transversal;prioridad: debería;est: 4 h;documentacion	RC / GA	31-T-03.md	abierto
+32	F-01 Integración automática con WhatsApp	fuera de alcance v1;futuro		32-F-01.md	abierto
+33	F-02 Aplicación móvil nativa y modo sin conexión	fuera de alcance v1;futuro		33-F-02.md	abierto
+34	F-03 Programa de lealtad para clientes frecuentes	fuera de alcance v1;futuro		34-F-03.md	abierto
+35	F-04 Facturación electrónica y pagos en línea	fuera de alcance v1;futuro		35-F-04.md	abierto
+36	F-05 Módulo de recetas	no se hará;futuro		36-F-05.md	abierto

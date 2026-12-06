@@ -16,3 +16,8 @@ jobs:
           cache: maven
       - name: Compilar y ejecutar pruebas JUnit
         run: mvn -B verify
+      - name: Publicar el WAR
+        uses: actions/upload-artifact@v4
+        with:
+          name: dulce-momento-war
+          path: target/dulce-momento.war

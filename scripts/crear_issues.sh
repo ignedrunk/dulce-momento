@@ -26,7 +26,7 @@ while IFS=$'\t' read -r num titulo etiquetas milestone archivo accion; do
       oleada-*) color="0E8A16";; est:*) color="C5DEF5";; elemento:*) color="1D76DB";;
       "fuera de alcance v1"|"no se hará"|futuro) color="BFBFBF";; *) color="5319E7";;
     esac
-    gh label create "$e" --color "$color" --force >/dev/null
+    gh label create "$e" --color "$color" --force >/dev/null || echo "No se pudo crear la etiqueta: [$e]"
   done
 done < scripts/issues.tsv
 

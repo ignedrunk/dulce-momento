@@ -12,7 +12,7 @@
 | Acceso a datos | DAO con JDBC | Consultas parametrizadas hacia MySQL. |
 | Servidor de base de datos | MySQL 8 | Usuarios, sabores, ventas por día, costos, tandas y bitácora. No guarda recetas. |
 | Repositorio | GitHub | Código, ramas `develop` y `master`, issues, milestones y pull requests. |
-| Integración continua | Travis-CI, Drone o GitHub Actions | En cada push y pull request ejecuta `mvn verify` (compila y corre JUnit). |
+| Integración continua | GitHub Actions (también hay configuración para Travis-CI y Drone) | En cada push y pull request ejecuta `mvn verify` (compila y corre JUnit). |
 | Tablero | Zube o Trello | Tablero de tareas sincronizado con los issues. |
 
 ## Capas de la aplicación (MVC)
